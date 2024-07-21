@@ -1,6 +1,6 @@
 Clone the GitHub repository with the following command
 ```bash
-https://github.com/Pierre-OL/Github-Wiki-practice.wiki.git
+git clone https://github.com/Pierre-OL/Github-Wiki-practice.wiki.git
 
 # Change director or folder
 
